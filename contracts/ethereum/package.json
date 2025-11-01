@@ -1,0 +1,44 @@
+{
+  "name": "recode-health",
+  "version": "1.0.0",
+  "description": "Decentralized Genomic Data Platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node",
+    "verify": "hardhat verify --network sepolia",
+    "backend": "node backend/server.js",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": ["genomics", "blockchain", "privacy", "RWA"],
+  "author": "ReCode Health Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-etherscan": "^3.1.7",
+    "@openzeppelin/hardhat-upgrades": "^2.0.0",
+    "chai": "^4.3.10",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/contracts-upgradeable": "^5.0.0",
+    "@suiet/wallet-kit": "^0.2.0",
+    "@mysten/sui.js": "^0.50.0",
+    "ethers": "^6.9.0",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "axios": "^1.6.0",
+    "multer": "^1.4.5-lts.1",
+    "crypto-js": "^4.2.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
